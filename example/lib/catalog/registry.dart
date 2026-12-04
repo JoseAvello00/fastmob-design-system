@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../pages/components/actions_docs.dart';
 import '../pages/components/brand_docs.dart';
+import '../pages/components/driver_docs.dart';
 import '../pages/components/inputs_docs.dart';
 import '../pages/components/ride_docs.dart';
 import '../pages/components/structure_docs.dart';
@@ -51,6 +52,7 @@ final List<ComponentDoc> componentDocs = [
   ...actionDocs,
   ...inputDocs,
   ...rideDocs,
+  ...driverDocs,
   ...brandDocs,
   ...structureDocs,
 ];
@@ -59,6 +61,7 @@ const _groupIcons = {
   'Ações': Icons.smart_button_outlined,
   'Campos': Icons.edit_outlined,
   'Corrida': Icons.electric_car_outlined,
+  'Motorista': Icons.ev_station_outlined,
   'Marca': Icons.bolt_rounded,
   'Estrutura': Icons.dashboard_outlined,
 };
