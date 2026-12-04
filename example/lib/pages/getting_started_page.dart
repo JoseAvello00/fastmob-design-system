@@ -19,11 +19,28 @@ class GettingStartedPage extends StatelessWidget {
       children: [
         const DemoBox(child: FastMobLogo()),
         const DocHeading('1. Adicionar o pacote'),
-        const DocText('No pubspec.yaml do app (dependência por caminho):'),
+        const DocText(
+          'O design system tem repositório próprio '
+          '(github.com/JoseAvello00/fastmob-design-system). Use como '
+          'submódulo git, como o FastMob faz, para editar junto com o app:',
+        ),
+        const CodeBlock(language: 'shell', r'''
+git submodule add https://github.com/JoseAvello00/fastmob-design-system.git packages/design_system
+'''),
+        const Gap.sm(),
         const CodeBlock(language: 'yaml', r'''
 dependencies:
   fastmob_design_system:
     path: packages/design_system
+'''),
+        const Gap.md(),
+        const DocText('Ou só consuma direto do GitHub, sem copiar o código:'),
+        const CodeBlock(language: 'yaml', r'''
+dependencies:
+  fastmob_design_system:
+    git:
+      url: https://github.com/JoseAvello00/fastmob-design-system.git
+      ref: main
 '''),
         const DocHeading('2. Aplicar o tema'),
         const CodeBlock(r'''

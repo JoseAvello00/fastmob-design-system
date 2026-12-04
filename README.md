@@ -3,9 +3,11 @@
 Tokens, tema e componentes do FastMob: mobilidade urbana **100% elétrica**,
 identidade **laranja** para marca e ação, **verde** para o que é ecológico.
 
-É um pacote Flutter **independente** (`fastmob_design_system`): compila, é
-analisado e testado sozinho, sem o app. O app consome o pacote por `path`, e
-qualquer outro projeto pode fazer o mesmo.
+É um pacote Flutter **independente** (`fastmob_design_system`), com repositório
+próprio: compila, é analisado e testado sozinho, sem o app. O app
+[FastMob (Mobile-2)](https://github.com/JoseAvello00/Mobile-2) usa este
+repositório como **submódulo git** em `packages/design_system`, e qualquer
+outro projeto Flutter pode usá-lo da mesma forma ou por dependência `git`.
 
 | | |
 | --- | --- |
@@ -23,11 +25,12 @@ playground (variações liga/desliga), tabela de propriedades, código pronto
 para copiar e orientações de quando usar e quando evitar.
 
 ```sh
-cd packages/design_system/example
+cd example
 flutter run -d chrome
 ```
 
-No VS Code: **Run and Debug → "Catálogo do design system (Chrome)"**.
+Dentro do FastMob: `packages/design_system/example`, ou no VS Code
+**Run and Debug → "Catálogo do design system (Chrome)"**.
 
 ```text
 Começar       Introdução (instalação, tema, regras, estrutura, contribuição)
@@ -38,12 +41,33 @@ Padrões       Entrada · Escolher a corrida · Avaliação
 
 ## Instalação
 
+Duas formas de usar em um app Flutter.
+
+**1. Submódulo git (como o FastMob faz).** O código do design system fica
+dentro do app e pode ser editado e versionado lá mesmo:
+
+```sh
+git submodule add https://github.com/JoseAvello00/fastmob-design-system.git packages/design_system
+```
+
 ```yaml
 # pubspec.yaml do app
 dependencies:
   fastmob_design_system:
     path: packages/design_system
 ```
+
+**2. Dependência git (só consumir).** O `pub` baixa o pacote direto do GitHub:
+
+```yaml
+dependencies:
+  fastmob_design_system:
+    git:
+      url: https://github.com/JoseAvello00/fastmob-design-system.git
+      ref: main          # ou uma tag de versão, ex.: v1.0.0
+```
+
+Depois, em qualquer um dos dois casos:
 
 ```dart
 import 'package:fastmob_design_system/fastmob_design_system.dart';
