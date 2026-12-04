@@ -5,7 +5,7 @@ identidade **laranja** para marca e ação, **verde** para o que é ecológico.
 
 É um pacote Flutter **independente** (`fastmob_design_system`), com repositório
 próprio: compila, é analisado e testado sozinho, sem o app. O app
-[FastMob (Mobile-2)](https://github.com/JoseAvello00/Mobile-2) usa este
+[FastMob](https://github.com/JoseAvello00/FastMob) usa este
 repositório como **submódulo git** em `packages/design_system`, e qualquer
 outro projeto Flutter pode usá-lo da mesma forma ou por dependência `git`.
 
