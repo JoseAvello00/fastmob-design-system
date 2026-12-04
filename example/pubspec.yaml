@@ -1,5 +1,5 @@
-name: design_system_gallery
-description: Galeria (sample app) de componentes do fastmob_design_system.
+name: fastmob_ds_catalog
+description: Catálogo do FastMob Design System para desenvolvedores (web e celular).
 publish_to: none
 version: 1.0.0
 

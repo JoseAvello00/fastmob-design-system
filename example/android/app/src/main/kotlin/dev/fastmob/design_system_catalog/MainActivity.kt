@@ -1,4 +1,4 @@
-package dev.carteira.design_system_gallery
+package dev.fastmob.design_system_catalog
 
 import io.flutter.embedding.android.FlutterActivity
 

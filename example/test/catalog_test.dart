@@ -1,9 +1,9 @@
 import 'dart:io';
 
-import 'package:design_system_gallery/catalog/registry.dart';
-import 'package:design_system_gallery/catalog/theme_mode.dart';
-import 'package:design_system_gallery/main.dart';
-import 'package:design_system_gallery/pages/foundations/colors_page.dart';
+import 'package:fastmob_ds_catalog/catalog/registry.dart';
+import 'package:fastmob_ds_catalog/catalog/theme_mode.dart';
+import 'package:fastmob_ds_catalog/main.dart';
+import 'package:fastmob_ds_catalog/pages/foundations/colors_page.dart';
 import 'package:fastmob_design_system/fastmob_design_system.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
